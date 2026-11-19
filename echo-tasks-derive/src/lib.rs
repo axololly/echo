@@ -172,17 +172,17 @@ pub fn interval(
 
             let wrapped = async || #ret_type {
                 #before_start
-                inner(ctx).await?;
+                let r = inner(ctx).await;
                 #after_finish
-                Ok(())
+                r
             };
         },
         None => quote! {
             let wrapped = async || #ret_type {
                 #before_start
-                inner().await?;
+                let r = inner().await;
                 #after_finish
-                Ok(())
+                r
             };
         }
     };

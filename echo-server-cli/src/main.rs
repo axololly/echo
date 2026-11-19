@@ -2,17 +2,20 @@ use std::{fs::{self, OpenOptions}, io, path::PathBuf, sync::Arc};
 
 use clap::Parser;
 use echo_server::router::EchoRouter;
+use pgtemp::{PgTempDB, PgTempDBBuilder};
 use rootcause::prelude::ResultExt;
 use rustls_pki_types::{CertificateDer, PrivateKeyDer, pem::PemObject};
-use sqlx::postgres::PgPoolOptions;
+use sqlx::{Executor, postgres::PgPoolOptions};
+use tempfile::TempDir;
 use tracing::Level;
 use tracing_subscriber::{Layer, Registry, filter::LevelFilter, fmt::layer, layer::SubscriberExt};
 
 #[derive(clap::Parser)]
 struct Cli {
     /// The PostgreSQL database URL to connect to.
+    /// By default, this makes a temporary database.
     #[arg(long)]
-    database_url: String,
+    database_url: Option<String>,
 
     /// How many PostgreSQL connections to allow.
     /// Default is 30.
@@ -20,8 +23,9 @@ struct Cli {
     db_connection_limit: Option<u32>,
 
     /// The assets directory to interact with.
+    /// By default, this is a temporary directory.
     #[arg(long)]
-    assets_dir: PathBuf,
+    assets_dir: Option<PathBuf>,
 
     /// The host IP to run the server on.
     /// By default, this is 0.0.0.0
@@ -29,7 +33,7 @@ struct Cli {
     host: Option<String>,
 
     /// The port to run the server on.
-    /// By default, it is 53815.
+    /// By default, it is 53816.
     #[arg(short, long)]
     port: Option<u16>,
 
@@ -69,11 +73,52 @@ async fn main() -> rootcause::Result<()> {
             .context("invalid PEM-encoded certificate")?
     };
 
-    let key = PrivateKeyDer::from_pem_file(cli.key)?;
+    let key = PrivateKeyDer::from_pem_file(cli.key)
+        .context("while getting private key from PEM file")?;
+
+    let mut _temp_dir = None;
+
+    let asset_dir = if let Some(dir) = &cli.assets_dir {
+        dir.as_path()
+    }
+    else {
+        let td = TempDir::new()?;
+
+        _temp_dir = Some(td);
+
+        _temp_dir.as_ref().unwrap().path()
+    };
+
+    let mut _temp_db = None;
+
+    let database_url = if let Some(url) = cli.database_url {
+        url
+    }
+    else {
+        let db = PgTempDB::from_builder(
+            PgTempDBBuilder::new()
+                .with_bin_path("/usr/lib/postgresql/18/bin")
+        );
+
+        let url = db.connection_uri();
+
+        _temp_db = Some(db);
+
+        url
+    };
+
+    dbg!(&database_url);
+    dbg!(asset_dir);
 
     let pool = PgPoolOptions::new()
         .max_connections(cli.db_connection_limit.unwrap_or(30))
-        .connect_lazy(&cli.database_url)?;
+        .connect_lazy(&database_url)?;
+
+    if _temp_db.is_some() {
+        let mut conn = pool.acquire().await?;
+
+        conn.execute(include_str!("../../SCHEMA.sql")).await?;
+    }
 
     let log_stderr_layer = layer()
         .with_writer(io::stderr)
@@ -112,14 +157,19 @@ async fn main() -> rootcause::Result<()> {
     let host = cli.host.as_deref().unwrap_or("0.0.0.0");
     let port = cli.port.unwrap_or(53816);
 
+    dbg!(host);
+    dbg!(port);
+
+    let router = Arc::new(EchoRouter::new());
+
     echo_server::runner::run(
         (host, port),
-        certs,
-        key,
+        certs.clone(),
+        key.clone_key(),
         cli.connection_limit.unwrap_or(100),
-        Arc::new(EchoRouter::new()),
-        pool,
-        cli.assets_dir
+        router.clone(),
+        pool.clone(),
+        asset_dir
     ).await?;
 
     Ok(())

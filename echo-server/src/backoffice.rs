@@ -5,7 +5,7 @@ use echo_tasks::interval;
 use echo_types::SnowflakeID;
 use rootcause::{Report, Result, prelude::ResultExt};
 use sqlx::PgPool;
-use tracing::error;
+use tracing::{error, info};
 
 use crate::{execute, fetch_opt_as};
 
@@ -24,16 +24,16 @@ async fn error_handler(err: Report) {
 #[on_error(error_handler)]
 pub async fn remove_unused_session_data(ctx: TaskContext) -> Result<()> {
     let clear_megolm_messages_stmt = "
-        DELETE FROM pending_message_keys pgmk
+        DELETE FROM pending_message_keys pmk
         USING messages AS msg
-        WHERE msg.id = pgmk.message_id
+        WHERE msg.id = pmk.message_id
         AND NOT EXISTS (
             SELECT 1 FROM conversation_members cm
             WHERE cm.conversation_id = msg.conversation_id
             AND cm.joined_at < msg.sent_at
             AND NOT EXISTS (
                 SELECT 1 FROM message_decryption_keys mdk
-                WHERE mdk.message_id = pgmk.message_id
+                WHERE mdk.message_id = pmk.message_id
                 AND mdk.user_id = cm.user_id
             )
         )
@@ -50,7 +50,7 @@ pub async fn remove_unused_session_data(ctx: TaskContext) -> Result<()> {
                   SELECT 1
                   FROM pending_message_keys AS pmk
                   WHERE pmk.message_id = msg.id
-                    AND pmk.epoch = gsk.epoch
+                    AND pmk.epoch = csk.epoch
               )
         )
         AND NOT EXISTS (
@@ -94,6 +94,8 @@ pub async fn delete_disappearing_messages(ctx: TaskContext) -> Result<()> {
     let row: Option<(SnowflakeID, DateTime<Utc>)> = fetch_opt_as!(&ctx.pool, stmt);
 
     let Some((message_id, delete_at)) = row else {
+        info!("No more disappearing messages to delete.");
+
         RUNNING_TASK.cancel();
 
         return Ok(());

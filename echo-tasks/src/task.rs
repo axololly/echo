@@ -170,3 +170,9 @@ impl RunningTask {
         self.start();
     }
 }
+
+impl Drop for RunningTask {
+    fn drop(&mut self) {
+        self.stop();
+    }
+}

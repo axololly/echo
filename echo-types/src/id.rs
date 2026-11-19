@@ -48,6 +48,11 @@ impl SnowflakeID {
         DateTime::from_timestamp_millis(timestamp + ECHO_EPOCH)
             .expect("cannot convert to UTC datetime (this should never fail)")
     }
+
+    /// Make a snowflake ID from a literal i64.
+    pub const fn from_i64(x: i64) -> Self {
+        Self { id: x }
+    }
 }
 
 impl Debug for SnowflakeID {

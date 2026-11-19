@@ -6,6 +6,7 @@ use rootcause::{Result, option_ext::OptionExt, prelude::ResultExt};
 use sqlx::postgres::PgPool;
 use quinn::{Endpoint, ServerConfig, VarInt, crypto::rustls::QuicServerConfig, rustls::{ServerConfig as RustlsServerConfig, pki_types::{CertificateDer, PrivateKeyDer}}};
 use tokio::sync::Mutex;
+use tracing::{error, info};
 
 use crate::{asset_storage::AssetStorage, backoffice::{RunningTasks, TaskContext, run_all_tasks}, error::ANOTHER_DEVICE_LOGGED_IN, events::{EventDispatcher, ProfileUpdatePubSub, TypingEventPubSub}, execute, router::{EchoContext, EchoRouter}, stream::Stream};
 
@@ -32,7 +33,7 @@ pub async fn run(
         .with_no_client_auth()
         .with_single_cert(certs, key)?;
 
-    crypto.alpn_protocols = vec![b"hq-29".to_vec()];
+    crypto.alpn_protocols = vec![b"echo-v1".to_vec()];
 
     let mut config = ServerConfig::with_crypto(
         Arc::new(QuicServerConfig::try_from(crypto).unwrap())
@@ -67,21 +68,40 @@ pub async fn run(
     });
 
     while let Some(inc) = endpoint.accept().await {
+        info!(
+            "New connection from: {} (validated: {})",
+            inc.remote_address(),
+            inc.remote_address_validated()
+        );
+
         if endpoint.open_connections() >= max_connections {
+            info!("Too many connections, refusing!");
+
             inc.refuse();
+
             continue;
         }
 
         // Ensure the client validates their IP address.
-        if !inc.remote_address_validated() {
-            inc.retry()?;
-            continue;
+        let inc = if inc.remote_address_validated() {
+            inc
         }
+        else if let Err(e) = inc.retry() {
+            e.into_incoming()
+        }
+        else {
+            continue;
+        };
 
-        let conn = inc.await?;
+        let conn = match inc.await {
+            Ok(conn) => conn,
+            Err(e) => {
+                error!("Error when establishing connection: {e:?}");
+                continue;
+            }
+        };
 
-        // Move handling incoming requests out of this thread.
-        tokio::spawn(handle_incoming_requests(
+        let fut = handle_incoming_requests(
             conn,
             router.clone(),
             pool.clone(),
@@ -92,7 +112,16 @@ pub async fn run(
                 typing_event_pubsub.clone(),
                 profile_update_pubsub.clone()
             )
-        ));
+        );
+
+        // Move handling incoming requests out of this thread.
+        tokio::spawn(async move {
+            let result = fut.await;
+
+            if let Err(e) = result {
+                error!("Error while fulfilling request: {e:?}");
+            }
+        });
     }
 
     Ok(())
