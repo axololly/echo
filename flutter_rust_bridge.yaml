@@ -1,0 +1,3 @@
+rust_input: crate::api
+rust_root: rust/echo-dart-bindings
+dart_output: lib/echo-client

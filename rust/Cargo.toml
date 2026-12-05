@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = [
+    "echo-client",
+    "echo-dart-bindings",
+    "echo-server",
+    "echo-server-cli",
+    "echo-server-derive",
+    "echo-types"
+]

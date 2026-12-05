@@ -1,0 +1,198 @@
+[  +11 ms] Unable to locate an Android SDK.
+[   +3 ms] executing: uname -m
+[   +1 ms] Exit code 0 from: uname -m
+[        ] x86_64
+[   +5 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +11 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +20 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +14 ms] Skipping pub get: version match.
+[  +12 ms] Found plugin integration_test at /home/axo/fvm/versions/3.44.6/packages/integration_test/
+[  +43 ms] Found plugin rust_lib_echo at /home/axo/dev/rust/echo-prototypes/rust_builder/
+[  +13 ms] Found plugin integration_test at /home/axo/fvm/versions/3.44.6/packages/integration_test/
+[  +28 ms] Found plugin rust_lib_echo at /home/axo/dev/rust/echo-prototypes/rust_builder/
+[   +7 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[        ] Skipping generating generated_plugins.cmake because it is up-to-date.
+[        ] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[        ] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[        ] Skipping generating generated_plugins.cmake because it is up-to-date.
+[  +23 ms] Initializing file store
+[   +4 ms] Skipping target: gen_localizations
+[   +1 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: /home/axo/dev/rust/echo-prototypes/.dart_tool/package_config.json}
+[   +4 ms] Found plugin integration_test at /home/axo/fvm/versions/3.44.6/packages/integration_test/
+[  +18 ms] Found plugin rust_lib_echo at /home/axo/dev/rust/echo-prototypes/rust_builder/
+[   +2 ms] gen_dart_plugin_registrant: Complete
+[        ] Skipping target: _composite
+[        ] complete
+[   +1 ms] Launching lib/main.dart on Linux in debug mode...
+[   +1 ms] /home/axo/fvm/versions/3.44.6/bin/cache/dart-sdk/bin/dartaotruntime /home/axo/fvm/versions/3.44.6/bin/cache/dart-sdk/bin/snapshots/frontend_server_aot.dart.snapshot --sdk-root /home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/common/flutter_patched_sdk/ --incremental --target=flutter --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.44.6 -DFLUTTER_CHANNEL=[user-branch] -DFLUTTER_GIT_URL=unknown source -DFLUTTER_FRAMEWORK_REVISION=ee80f08bbf -DFLUTTER_ENGINE_REVISION=83675ed276 -DFLUTTER_DART_VERSION=3.12.2 --output-dill /tmp/flutter_tools.ULSZRP/flutter_tool.MULYSD/app.dill --packages /home/axo/dev/rust/echo-prototypes/.dart_tool/package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-scheme org-dartlang-root --initialize-from-dill build/ca20c5a39c6207332a2f058f87dbc2bf.cache.dill.track.dill --verbosity=error --enable-experiment=alternative-invalidation-strategy
+[   +9 ms] Building Linux application...
+[   +3 ms] <- compile package:echo/main.dart
+[   +1 ms] executing: [/home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/] cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug -DFLUTTER_TARGET_PLATFORM=linux-x64 /home/axo/dev/rust/echo-prototypes/linux
+[  +31 ms] -- Configuring done (0.0s)
+[   +8 ms] -- Generating done (0.0s)
+[        ] -- Build files have been written to: /home/axo/dev/rust/echo-prototypes/build/linux/x64/debug
+[   +3 ms] executing: ninja -C /home/axo/dev/rust/echo-prototypes/build/linux/x64/debug install
+[   +3 ms] ninja: Entering directory `/home/axo/dev/rust/echo-prototypes/build/linux/x64/debug'
+[ +164 ms] [1/7] Generating librust_lib_echo.so, _phony_
+[        ] FAILED: plugins/rust_lib_echo/librust_lib_echo.so plugins/rust_lib_echo/_phony_ /home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo/librust_lib_echo.so /home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo/_phony_ 
+[   +5 ms] cd /home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo && /usr/bin/cmake -E env CARGOKIT_CMAKE=/usr/bin/cmake CARGOKIT_CONFIGURATION=Debug CARGOKIT_MANIFEST_DIR=/home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/.plugin_symlinks/rust_lib_echo/linux/../../rust CARGOKIT_TARGET_TEMP_DIR=/home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo/cargokit_build CARGOKIT_OUTPUT_DIR=/home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo CARGOKIT_TARGET_PLATFORM=linux-x64 CARGOKIT_TOOL_TEMP_DIR=/home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo/cargokit_build/tool CARGOKIT_ROOT_PROJECT_DIR=/home/axo/dev/rust/echo-prototypes/linux CARGOKIT_OHOS_SDK_HOME= /home/axo/dev/rust/echo-prototypes/rust_builder/cargokit/run_build_tool.sh build-cmake
+[        ] SEVERE: ================================================================================
+[        ] SEVERE: Cargokit BuildTool failed with error:
+[        ] SEVERE: --------------------------------------------------------------------------------
+[        ] SEVERE: Failed to parse package manifest at /home/axo/dev/rust/echo-prototypes/rust/Cargo.toml: Missing package section
+[        ] SEVERE: --------------------------------------------------------------------------------
+[        ] SEVERE: #0      CrateInfo.parseManifest (package:build_tool/src/cargo.dart:34:7)
+[        ] SEVERE: #1      CrateInfo.load (package:build_tool/src/cargo.dart:46:12)
+[        ] SEVERE: #2      BuildEnvironment.fromEnvironment (package:build_tool/src/builder.dart:99:33)
+[        ] SEVERE: #3      BuildCMake.build (package:build_tool/src/build_cmake.dart:26:42)
+[        ] SEVERE: #4      BuildCMakeCommand.runBuildCommand (package:build_tool/src/build_tool.dart:79:17)
+[        ] SEVERE: #5      BuildCommand.run (package:build_tool/src/build_tool.dart:37:11)
+[        ] SEVERE: #6      CommandRunner.runCommand (package:args/command_runner.dart:212:27)
+[        ] SEVERE: #7      CommandRunner.run.<anonymous closure> (package:args/command_runner.dart:122:25)
+[        ] SEVERE: #8      new Future.sync (dart:async/future.dart:325:27)
+[        ] SEVERE: #9      CommandRunner.run (package:args/command_runner.dart:122:14)
+[        ] SEVERE: #10     runMain (package:build_tool/src/build_tool.dart:256:18)
+[        ] SEVERE: #11     runMain (package:build_tool/build_tool.dart:7:21)
+[        ] SEVERE: #12     main (file:///home/axo/dev/rust/echo-prototypes/build/linux/x64/debug/plugins/rust_lib_echo/cargokit_build/tool/bin/build_tool_runner.dart:3:14)
+[        ] SEVERE: #13     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:311:33)
+[        ] SEVERE: #14     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+[        ] SEVERE: --------------------------------------------------------------------------------
+[        ] SEVERE: BuildTool arguments: [build-cmake]
+[        ] SEVERE: ================================================================================
+[+2597 ms] [2/7] Generating /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/libflutter_linux_gtk.so, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_engine.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_method_call.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_method_response.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_value.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/fl_view.h, /home/axo/dev/rust/echo-prototypes/linux/flutter/ephemeral/flutter_linux/flutter_linux.h, _phony_
+[        ] [  +13 ms] Unable to locate an Android SDK.
+[        ] [   +3 ms] executing: uname -m
+[        ] [   +3 ms] Exit code 0 from: uname -m
+[        ] [        ] x86_64
+[        ] [   +6 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [   +4 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [  +27 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [   +6 ms] Initializing file store
+[        ] [   +5 ms] Done initializing file store
+[        ] [  +31 ms] Skipping target: dart_build
+[        ] [   +1 ms] Skipping target: gen_dart_plugin_registrant
+[        ] [ +326 ms] Skipping target: unpack_linux
+[        ] [        ] Skipping target: install_code_assets
+[        ] [        ] Skipping target: gen_localizations
+[ +535 ms] [ +261 ms] kernel_snapshot_program: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: /home/axo/dev/rust/echo-prototypes/lib/echo-client/frb_generated.dart,/home/axo/dev/rust/echo-prototypes/lib/echo-client/api.dart,/home/axo/dev/rust/echo-prototypes/lib/echo-client/frb_generated.io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/flutter_rust_bridge_for_generated.dart,/home/axo/.pub-cache/hosted/pub.dev/freezed_annotation-3.1.0/lib/freezed_annotation.dart,/home/axo/dev/rust/echo-prototypes/lib/echo-client/api.freezed.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/flutter_rust_bridge_for_generated_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/logging/frb_logging.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/json_annotation.dart,/home/axo/.pub-cache/hosted/pub.dev/freezed_annotation-3.1.0/lib/freezed_annotation.g.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/flutter_rust_bridge_for_generated_common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/dart_opaque/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/droppable/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_uint8list/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/manual_impl/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/platform_types/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/platform_utils/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/third_party/flutter_foundation_serialization/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/logging-1.3.0/lib/logging.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/allowed_keys_helpers.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/checked_helpers.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/enum_helpers.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_converter.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_enum.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_key.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_literal.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_serializable.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_value.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/flutter_rust_bridge.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/codec/cst.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/codec/dco.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/codec/pde.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/codec/sse.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/dart_opaque/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/exceptions.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/loader/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/api.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/api_impl.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/entrypoint.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/handler.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/wire.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/manual_impl/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/misc/box.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/misc/rust_opaque.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/misc/simple_disposable.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/rust_arc/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/stream/stream_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/task.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_frb_rust_binding/generalized_frb_rust_binding.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/platform_types/platform_types.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_uint8list/rust_vec_u8.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/dart_c_object_into_dart/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_typed_data/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/ffigen_generated/multi_package.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/third_party/flutter_foundation_serialization/read_buffer.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/third_party/flutter_foundation_serialization/write_buffer.dart,/home/axo/.pub-cache/hosted/pub.dev/logging-1.3.0/lib/src/level.dart,/home/axo/.pub-cache/hosted/pub.dev/logging-1.3.0/lib/src/log_record.dart,/home/axo/.pub-cache/hosted/pub.dev/logging-1.3.0/lib/src/logger.dart,/home/axo/.pub-cache/hosted/pub.dev/json_annotation-4.12.0/lib/src/json_serializable.g.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_typed_data/generalized_typed_data.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/loader/loader.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/codec/base.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/manual_impl/manual_impl.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/platform_utils/platform_utils.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/main_components/port_manager.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/misc/version.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/dart_opaque/dart_opaque.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_isolate/generalized_isolate.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/utils/single_complete_port.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/consts.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/droppable/droppable.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/async.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/utils/port_generator.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_frb_rust_binding/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_uint8list/generalized_uint8list.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_typed_data/common.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/loader/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/utils/base_lazy_port_manager.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_isolate/_io.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/droppable/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/async_cache.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/async_memoizer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/byte_collector.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/cancelable_operation.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/chunked_stream_reader.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/event_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/future.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/stream.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/stream_consumer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/stream_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/delegate/stream_subscription.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/future_group.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/lazy_stream.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/null_stream_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/restartable_timer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/error.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/future.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/result.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/value.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/single_subscription_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/sink_base.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_closer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_completer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_extensions.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_group.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_queue.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_completer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_extensions.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_splitter.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_subscription_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_zip.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/subscription_stream.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/typed_stream_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/flutter_rust_bridge-2.13.0/lib/src/generalized_uint8list/_common.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/typed/stream_subscription.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/capture_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/capture_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/release_sink.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/result/release_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_transformer/reject_errors.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_transformer/handler_transformer.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_transformer/stream_transformer_wrapper.dart,/home/axo/.pub-cache/hosted/pub.dev/async-2.13.1/lib/src/stream_sink_transformer/typed.dart}
+[   +5 ms] [   +7 ms] /home/axo/fvm/versions/3.44.6/bin/cache/dart-sdk/bin/dartaotruntime /home/axo/fvm/versions/3.44.6/bin/cache/dart-sdk/bin/snapshots/frontend_server_aot.dart.snapshot --sdk-root /home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/common/flutter_patched_sdk/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.44.6 -DFLUTTER_CHANNEL=[user-branch] -DFLUTTER_GIT_URL=unknown source -DFLUTTER_FRAMEWORK_REVISION=ee80f08bbf -DFLUTTER_ENGINE_REVISION=83675ed276 -DFLUTTER_DART_VERSION=3.12.2 -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --packages /home/axo/dev/rust/echo-prototypes/.dart_tool/package_config.json --output-dill /home/axo/dev/rust/echo-prototypes/.dart_tool/flutter_build/8a8c7eae95c9f2f687fe565fcfbd051f/app.dill --depfile /home/axo/dev/rust/echo-prototypes/.dart_tool/flutter_build/8a8c7eae95c9f2f687fe565fcfbd051f/kernel_snapshot_program.d --incremental --initialize-from-dill /home/axo/dev/rust/echo-prototypes/.dart_tool/flutter_build/8a8c7eae95c9f2f687fe565fcfbd051f/app.dill --verbosity=error package:echo/main.dart
+[        ] [ +609 ms] kernel_snapshot_program: Complete
+[        ] [ +495 ms] debug_bundle_linux-x64_assets: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: /home/axo/dev/rust/echo-prototypes/.dart_tool/flutter_build/8a8c7eae95c9f2f687fe565fcfbd051f/app.dill}
+[   +1 ms] [  +90 ms] impellerc command: [/home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/linux-x64/impellerc, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=/home/axo/dev/rust/echo-prototypes/build/flutter_assets/shaders/ink_sparkle.frag, --spirv=/home/axo/dev/rust/echo-prototypes/build/flutter_assets/shaders/ink_sparkle.frag.spirv, --input=/home/axo/fvm/versions/3.44.6/packages/flutter/lib/src/material/shaders/ink_sparkle.frag, --input-type=frag, --include=/home/axo/fvm/versions/3.44.6/packages/flutter/lib/src/material/shaders, --include=/home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/linux-x64/shader_lib]
+[   +1 ms] [   +1 ms] impellerc command: [/home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/linux-x64/impellerc, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=/home/axo/dev/rust/echo-prototypes/build/flutter_assets/shaders/stretch_effect.frag, --spirv=/home/axo/dev/rust/echo-prototypes/build/flutter_assets/shaders/stretch_effect.frag.spirv, --input=/home/axo/fvm/versions/3.44.6/packages/flutter/lib/src/material/shaders/stretch_effect.frag, --input-type=frag, --include=/home/axo/fvm/versions/3.44.6/packages/flutter/lib/src/material/shaders, --include=/home/axo/fvm/versions/3.44.6/bin/cache/artifacts/engine/linux-x64/shader_lib]
+[        ] [ +426 ms] debug_bundle_linux-x64_assets: Complete
+[        ] [ +167 ms] Persisting file store
+[        ] [   +3 ms] Done persisting file store
+[        ] [   +6 ms] build succeeded.
+[        ] [        ] "flutter assemble" took 2,478ms.
+[        ] [   +3 ms] Running 1 shutdown hook
+[        ] [        ] Shutdown hooks complete
+[        ] [        ] exiting with code 0
+[        ] ninja: build stopped: subcommand failed.
+[   +1 ms] Building Linux application... (completed in 3.4s)
+[   +1 ms] "flutter run" took 3,937ms.
+[        ] Running 3 shutdown hooks
+[   +1 ms] Shutdown hooks complete
+[        ] exiting with code 1

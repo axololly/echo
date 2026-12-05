@@ -1,0 +1,18 @@
+[package]
+name = "rust_lib_echo"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "staticlib", "lib"]
+
+[dependencies]
+chrono = "0.4.45"
+echo-client = { version = "0.1.0", path = "../echo-client" }
+echo-server = { version = "0.1.0", path = "../echo-server" }
+echo-types = { version = "0.1.0", path = "../echo-types" }
+flutter_rust_bridge = { version = "=2.13.0", features = ["chrono"] }
+tokio = { version = "1.54.1", features = ["rt"] }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(frb_expand)'] }

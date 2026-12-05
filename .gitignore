@@ -1,1 +1,6 @@
 target/
+**/target/
+build/
+.fdemon/
+.dart_tool/
+.flutter-plugins-dependencies
